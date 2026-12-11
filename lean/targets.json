@@ -24,6 +24,30 @@
           "value": "分类固定接线下自乘等于给定目标的全部输入盒，可以精确判定哪些盒的两份副本能模拟该目标。若目标盒使通信复杂度坍缩，分类也给出经该接线和该目标认证的全部坍缩输入盒。"
         }
       },
+      "review": {
+        "boundary_cases": "Real probability parameters include both endpoints. Strict interval bounds and point cells represent their respective coordinate conditions. The list must represent empty and nonempty root sections exactly.",
+        "correspondence": {
+          "conclusion": "The requested finite description covers exactly the admissible triples and every listed cell extends each of its admissible prefixes.",
+          "correspondence": "The first forty-eight coordinates fix the wiring and target. The last sixteen describe every candidate root in the resulting section of the cell union.",
+          "definitions": "The box conditions come from equations one through three. The mixed wiring and its product come from equations five, six and nine and Definition Four.",
+          "hypotheses": "The target and candidate are bipartite binary non-signalling boxes. All six wiring rules take real probability values and obey local non-cyclicity.",
+          "reviewer": "site-review-oEWqHSb9D-85LpoZUGh089ybWqtQ9bwetJXgDqTCwd0",
+          "scope": "The paper’s question is an inverse image under its two-box mixed wiring operation. The cell format is a formalization choice and the collapse implication is motivation.",
+          "source_statement": "Page thirty asks for all non-signalling boxes whose self-product under a given fixed wiring equals the prescribed target box."
+        },
+        "dependencies": "The statement uses the paper’s binary non-signalling constraints and mixed product, together with real polynomial specialization and root ordering from the manuscript. The Lean target imports Mathlib.",
+        "domains": "Each box has four binary arguments and sixteen real entries. Four two-argument and two three-argument rules give thirty-two real wiring entries. Polynomials in the cell data have rational coefficients.",
+        "evidence": {
+          "audit_sha256": "894eedd8bf15c5e419f1be65409da58318c5ebfb74345202e6740c0618e9b762",
+          "owner_pull_request": 1,
+          "proposal_sha256": "2f28e7a5aa29b0109cadf068a66f687fdeb20ccae17c4a3e336a4ba3faab1d11"
+        },
+        "nonvacuity": "The all-zero wiring produces the deterministic zero output box for every non-signalling root candidate. The same wiring with the deterministic one target has an empty root section.",
+        "preparer": "site-publication-19a77a524b07b0e8b734e62154870231cdefcc8a",
+        "reviewer": "site-review-oEWqHSb9D-85LpoZUGh089ybWqtQ9bwetJXgDqTCwd0",
+        "source_sha256": "23734e209c4c97046bf34e28012d00d207b7a375297b7d29c4bc5ed8e5402c62",
+        "target_digest": "a649bb1f511ae737cd453232f4d601e92486e4cdd5e55ad10ab826ffc9ae4a33"
+      },
       "source": {
         "authors": [
           "Pierre Botteron",
@@ -38,7 +62,7 @@
         "revision": "19a77a524b07b0e8b734e62154870231cdefcc8a",
         "sha256": "23734e209c4c97046bf34e28012d00d207b7a375297b7d29c4bc5ed8e5402c62"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "a649bb1f511ae737cd453232f4d601e92486e4cdd5e55ad10ab826ffc9ae4a33"
     }
   }
