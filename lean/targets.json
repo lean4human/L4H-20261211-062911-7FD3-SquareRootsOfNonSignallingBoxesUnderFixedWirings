@@ -9,5 +9,37 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-062911-7FD3-SquareRootsOfNonSignallingBoxesUnderFixedWirings",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Let \\(P\\) be any bipartite binary-input, binary-output non-signalling box. Fix any mixed two-box wiring \\(W\\) as defined below. Determine the entire set\n\\[\n\\{Q\\in\\mathrm{NS}:(Q\\boxtimes_W Q)(a,b\\mid x,y)=P(a,b\\mid x,y)\n  \\text{ for all }a,b,x,y\\in\\{0,1\\}\\}.\n\\]\nThe classification must cover every pair of a target box and a fixed wiring, including pairs with empty root sets.\n\nFor the Lean target, give the classification by a finite list of cylindrical cells. Use the thirty-two wiring entries in the order \\(f_1,f_2,g_1,g_2,f_3,g_3\\), then the sixteen entries of \\(P\\), then the sixteen entries of \\(Q\\). Within each block use lexicographic order on the arguments shown below. Describe each successive coordinate by either one real root or an open interval whose finite bounds are real roots. Allow unbounded intervals. Specify each root by its zero-based index among the distinct real roots in increasing order of a nonzero polynomial in that coordinate. Its coefficients are rational polynomials in the preceding coordinates. At every step the condition must admit a value for each prefix satisfying the earlier conditions. The union of the cells must equal the full set of admissible wiring, target, and root triples. Fixing the wiring and target coordinates then gives exactly the requested square roots.",
+          "title": "Classify the square roots of a non-signalling box under a fixed wiring",
+          "value": "Describing every input box that produces a prescribed target when used twice under a fixed wiring determines when that target can be simulated by two copies. For a collapsing target, it classifies the inputs certified to collapse communication complexity by that wiring and target."
+        },
+        "zh": {
+          "statement": "设 \\(P\\) 是任意一个双方各有二元输入和二元输出的无信号盒。固定任意一个如下所定义的双盒混合接线 \\(W\\)。求出完整集合\n\\[\n\\{Q\\in\\mathrm{NS}:\\text{ 对所有 }a,b,x,y\\in\\{0,1\\},\\\n  (Q\\boxtimes_W Q)(a,b\\mid x,y)=P(a,b\\mid x,y)\\}.\n\\]\n分类应覆盖每一对目标盒和固定接线，包括平方根集为空的情形。\n\nLean 目标采用有限个柱形胞腔给出分类。坐标依次为 \\(f_1,f_2,g_1,g_2,f_3,g_3\\) 的三十二个接线参数、\\(P\\) 的十六个表项以及 \\(Q\\) 的十六个表项。各块内按下文所示的参数顺序作字典排序。逐坐标用一个实根或以实根为有限端点的开区间描述，允许无界区间。每个实根由该坐标的一个非零一元多项式给出，按不同实根从小到大排列，编号从零起算。多项式的系数是先前坐标的有理系数多项式。每一步都要求对满足先前条件的每个坐标前缀，当前坐标至少有一个允许值。胞腔的并集必须恰好等于满足接线、目标盒和平方根条件的全部三元组。固定接线和目标盒坐标后，即得到所求的全部平方根。",
+          "title": "固定接线下无信号盒的平方根分类",
+          "value": "分类固定接线下自乘等于给定目标的全部输入盒，可以精确判定哪些盒的两份副本能模拟该目标。若目标盒使通信复杂度坍缩，分类也给出经该接线和该目标认证的全部坍缩输入盒。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Pierre Botteron",
+          "Anne Broadbent",
+          "Reda Chhaibi",
+          "Ion Nechita",
+          "Clément Pellegrini"
+        ],
+        "locator": "Conclusion, page thirty, paragraph on square roots of a box.",
+        "path": "README.md",
+        "prior_credit": "Pierre Botteron, Anne Broadbent, Reda Chhaibi, Ion Nechita and Clément Pellegrini defined the mixed wiring product and posed the square root classification.",
+        "revision": "19a77a524b07b0e8b734e62154870231cdefcc8a",
+        "sha256": "23734e209c4c97046bf34e28012d00d207b7a375297b7d29c4bc5ed8e5402c62"
+      },
+      "state": "preparing",
+      "target_digest": "a649bb1f511ae737cd453232f4d601e92486e4cdd5e55ad10ab826ffc9ae4a33"
+    }
+  }
 }
